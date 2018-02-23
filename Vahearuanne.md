@@ -19,8 +19,10 @@ API, et saada väljakute kohta vajaliku info. - Fred - done
 
 ### Raport
 
-Fred - Javas vajalikud klassid tehtud. Gradle abil saab buildida, builditud versioon on AWS Elastic Bean serveris üleval. 
+Fred - Javas vajalikud klassid tehtud. Gradle abil saab buildida, builditud versioon on AWS Elastic Bean serveris üleval.
+ 
 Indrek - Lehe üldine CSS, skoori vaade.
+
 Henrik - Lehe üldine skeleton, väljaku valimise vaade, redux store.
 
 ### Ülevaade
