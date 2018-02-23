@@ -1,7 +1,7 @@
-* Mängija tahab kuskile oma discgold mängu skoore märkida
-* Mängija tahab, et mu skooridest tehakse kokkuvõte
+* Mängija tahab kuskile oma discgolf mängu skoore märkida
+* Mängija tahab, et ta skooridest tehakse kokkuvõte
 * Mängija saab sisestada enda nime
-* Mängija saab valida õige väljaku kuvatud valikutest
+* Mängija saab valida õige väljaku kuvatud valikute seast
 
 ###  Töö progress
 
