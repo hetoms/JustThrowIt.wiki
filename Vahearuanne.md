@@ -5,7 +5,7 @@
 
 ###  Töö progress
 
-UI mockup (põhikujundus) - Indrek - done
+UI mockup (põhikujundus) - Indrek (u 1h)- done
 
 Väljaku valimine - Henrik - done
 
