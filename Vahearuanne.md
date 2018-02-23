@@ -6,10 +6,15 @@
 ###  Töö progress
 
 UI mockup (põhikujundus) - Indrek - done
+
 Väljaku valimine - Henrik - done
+
 Skoori lisamine +- nuppudega - Fred
+
 Skoori arvutamine ühel väljakul, ühe inimese vaatepunktist. - Henrik
+
 Skoori kuvamine. - Indrek 8h
+
 API, et saada väljakute kohta vajaliku info. - Fred - done
 
 ### Raport
