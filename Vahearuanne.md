@@ -1,6 +1,6 @@
 * Mängijana tahan kuskile oma discgolf mängu skoore märkida, et ei peaks neid ise meeles hoidma.
 * Mängijana tahan, et mu skooridest tehakse kokkuvõte, et võrrelda seda teistega mängu lõpus.
-* Mängijana tahan, et mu ma eristuks teistest selles kokkuvõttes.
+* Mängijana tahan, et ma eristuks teistest selles kokkuvõttes.
 * Mängijana tahan, et mul on võimalik valida sobiv väljak, et ma ei pea ise toksima sisse väljaku infot.
 
 ###  Töö progress
