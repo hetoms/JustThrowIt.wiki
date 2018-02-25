@@ -1,7 +1,7 @@
-* Mängija tahab kuskile oma discgolf mängu skoore märkida
-* Mängija tahab, et ta skooridest tehakse kokkuvõte
-* Mängija saab sisestada enda nime
-* Mängija saab valida õige väljaku kuvatud valikute seast
+* Mängijana tahan kuskile oma discgolf mängu skoore märkida, et ei peaks neid ise meeles hoidma.
+* Mängijana tahan, et mu skooridest tehakse kokkuvõte, et võrrelda seda teistega mängu lõpus.
+* Mängijana tahan, et mu ma eristuks teistest selles kokkuvõttes.
+* Mängijana tahan, et mul on võimalik valida sobiv väljak, et ma ei pea ise toksima sisse väljaku infot.
 
 ###  Töö progress
 
