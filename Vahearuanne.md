@@ -9,11 +9,11 @@ UI mockup (põhikujundus) - Indrek (u 1h)- done
 
 Väljaku valimine - Henrik - done
 
-Skoori lisamine +- nuppudega - Fred
+Skoori lisamine +- nuppudega - Fred - done
 
-Skoori arvutamine ühel väljakul, ühe inimese vaatepunktist. - Henrik
+Skoori arvutamine ühel väljakul, ühe inimese vaatepunktist. - Henrik - done
 
-Skoori kuvamine. - Indrek 8h
+Skoori kuvamine. - Indrek 8h - done
 
 API, et saada väljakute kohta vajaliku info. - Fred - done
 
