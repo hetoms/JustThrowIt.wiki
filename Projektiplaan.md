@@ -16,3 +16,10 @@
 ## Kolmas Iteratsioon - game lobby?
 * Kasutaja audentimine parooliga (sisselogimine) - Fred
 * Grupimängu sisenemine - kood, lobby, - Indrek
+
+## Lean printsiibid
+* Eliminate Waste
+* Build Quality In
+* Deliver Fast
+* Respect People
+* Optimise The Whole
