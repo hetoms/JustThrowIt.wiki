@@ -11,3 +11,4 @@
 ### Mida võiks:
 
 * Backend ja frontend koodi võiks üksteisele seletada, et kõik tiimi liikmed aru saaks
+* Võiks üritada koodi esimese korraga nii kirjutada, et see ei vaja refaktoreerimist
