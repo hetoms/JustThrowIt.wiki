@@ -1,12 +1,13 @@
 ### Hästi: 
 
-* saime oma asjad tehtud ja rohkemgi
-* modifitseerisime natuke plaani, et MVP töötaks normaalselt
+* Saime oma asjad tehtud ja rohkemgi
+* Modifitseerisime natuke plaani, et MVP töötaks normaalselt
+* Töökäik sujus hästi ja kohe olid rollid paigas
 
 ### Halvasti: 
 
-* konfliktid merge'misega
-* esialgne plaan ei pidanud päris paika, backend pidi alles hiljem tulema
+* Konfliktid merge'misega
+* Esialgne plaan ei pidanud päris paika, backend pidi alles hiljem tulema
 
 ### Mida võiks:
 
