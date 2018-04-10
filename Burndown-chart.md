@@ -1,4 +1,4 @@
-![Burndown chart](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/30019847_1784736901584909_187713528_n.png?_nc_cat=0&_nc_eui2=v1%3AAeFROMdFVHR_naxJUXrCvy6i6yPuyyxniPNe5XMIUZo-ggdKnSw8g222F1VeQuK2JQi4qGR_PddQN0hxTs362xYZWeojjslKNszVKT1bvjwSNg&oh=94bfc7d8171934e9a317327029dbd23f&oe=5AC69702)
+![](https://lh4.googleusercontent.com/So0D1iTc50xXgsO1-wwbpNLrEKjDLCIV2xTrY-HOlBfA5G9Q0btuD-RamzDsPlBu2N6yYXzo7CT8cPKoVIOq=w2560-h1243)
 
 * Punane joon - teoreetiline töökäik
 * Sinine joon - tegelik töökäik
