@@ -6,4 +6,4 @@
 * Päringute limiteerimist pole.
 
 ### Analüüs:
-Peame sisse logimise ümber tegema, backendis tuleb teha password check mitte frontendis.
+Peame sisse logimise ümber tegema, backendis tuleb teha password check mitte frontendis. Kolimine HTTPS peale.
