@@ -18,3 +18,5 @@ Lihtne ja arusaadav.
 
 ### Registeerimise vaade:
 Registeerimise vaatel ei meeldi roheline värv, register ja cancel võiks eraldi välja toodud olla, enamusele meeldis.
+
+Link: [Results](https://docs.google.com/spreadsheets/d/1V9j-vQvGsCHnhZ56UAU5qtEihmA-OikvbJxdBYcFalE/edit?usp=sharing)
